@@ -1,0 +1,20 @@
+{
+  "name": "@ebook/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "test": "tsx --test test/pdf-tools.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^9.4.0",
+    "@fastify/helmet": "^11.1.1",
+    "@fastify/rate-limit": "^9.1.0",
+    "@fastify/static": "^6.12.0",
+    "fast-xml-parser": "^5.3.0",
+    "fastify": "^4.28.1",
+    "sharp": "^0.34.4"
+  }
+}
